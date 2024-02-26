@@ -1,4 +1,4 @@
-# Generic - Gemini Pro Integration
+# Generic - Gemini Pro Based
 
 ## Overview
 
