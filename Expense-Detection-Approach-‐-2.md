@@ -1,3 +1,5 @@
+# Generic - Gemini Pro Integration
+
 ## Overview
 
 This approach to expense detection in Project-K uses the Gemini Pro Vision model from Google Cloud Platform. This model is a powerful machine learning model that can recognize expenses from any generic bill, regardless of the store.
