@@ -1,3 +1,4 @@
+# Manual - Template Based
 ## Overview
 The first approach to expense detection in Project-K is based on handcrafted rules. We define a set of rules for Walmart store, and these rules are used to extract the expense details from the bill image. This approach is simpler than using machine learning models, but it can still be effective for simple receipts.
 
